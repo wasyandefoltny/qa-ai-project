@@ -1,0 +1,6 @@
+Текстова фіксація результатів зі скріншотів (не сирий лог):
+11.12.2026
+review-qa: P2 boolean quantity, P3 exact response types; 5 tests passed; QA post/stop OK.
+gen-test: boolean-true added; Ruff passed; 6 tests passed; QA post/stop OK.
+analyze-fail: temporary test expected 201, received 400; 1 failed; temporary test removed; 6 tests passed; QA stop OK.
+Allure: 6 test cases, 100%, 343 ms, 15:52:04.

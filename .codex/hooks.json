@@ -1,0 +1,45 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 scripts/codex_guard.py pre --hook",
+            "commandWindows": "py -3.12 scripts/codex_guard.py pre --hook",
+            "timeout": 240,
+            "statusMessage": "QA guard: pre"
+          }
+        ],
+        "matcher": "Bash|apply_patch"
+      }
+    ],
+    "PostToolUse": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 scripts/codex_guard.py post --hook",
+            "commandWindows": "py -3.12 scripts/codex_guard.py post --hook",
+            "timeout": 240,
+            "statusMessage": "QA guard: post"
+          }
+        ],
+        "matcher": "Bash|apply_patch"
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 scripts/codex_guard.py stop --hook",
+            "commandWindows": "py -3.12 scripts/codex_guard.py stop --hook",
+            "timeout": 240,
+            "statusMessage": "QA guard: stop"
+          }
+        ]
+      }
+    ]
+  }
+}
